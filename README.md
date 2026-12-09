@@ -12,7 +12,7 @@ For Attio, fill in `ATTIO_CLIENT_ID` and `ATTIO_CLIENT_SECRET` (the Shuttio Atti
 
 For Capsule, fill in `CAPSULE_CLIENT_ID` and `CAPSULE_CLIENT_SECRET`: a Capsule application of its own (developer.capsulecrm.com → Register application) with the same callback as its redirect URI, since Capsule checks the redirect URI against the application's and takes only one per application (a comma-separated list is read as one address and breaks every callback). The connection asks for read access only.
 
-For Cloze, fill in `CLOZE_CLIENT_ID` and `CLOZE_CLIENT_SECRET` (the Shuttio Cloze app, with the same callback added to its redirect URLs; Cloze takes several). The connection asks for `basic read_relation read_content`: read access only.
+For Cloze, fill in `CLOZE_CLIENT_ID` and `CLOZE_CLIENT_SECRET` (the Shuttio Cloze app, with the same callback added to its redirect URLs; Cloze takes several). The connection asks for `basic read_relation`: read access only. Cloze does not grant `read_content` to integration platforms, so notes and to dos are not moved from Cloze through this connection.
 
 **Workspace admin, once per workspace.**
 
