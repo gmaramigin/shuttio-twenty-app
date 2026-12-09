@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.10.1
+
+- The Cloze connection asks for `basic read_relation` only. Cloze refused `read_content` to Shuttio (review, 2026-12-09: it does not grant it to integration platforms), so notes and to dos are not moved from Cloze through Twenty; people, companies and projects are.
+
 ## 2.10.0
 
 - Cloze as a source next to HubSpot, Attio and Capsule: a Cloze connection provider (workspace-shared, scopes `basic read_relation read_content`), `cloze-identify-account` pins a connection to one Cloze account by its profile key, and `source-token` and the status route take `provider=cloze`. Optional server variables `CLOZE_CLIENT_ID`/`CLOZE_CLIENT_SECRET`.
